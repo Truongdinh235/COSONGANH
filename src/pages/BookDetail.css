@@ -1,0 +1,187 @@
+.book-detail {
+  padding: 2rem 0;
+}
+
+.back-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: opacity 0.3s;
+}
+
+.back-btn:hover {
+  opacity: 0.9;
+}
+
+.book-detail-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.book-detail-image {
+  width: 100%;
+}
+
+.book-detail-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.book-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.book-detail-info h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.book-detail-author {
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.book-detail-category {
+  font-size: 1rem;
+  color: #999;
+}
+
+.book-detail-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #dc3545;
+  margin: 1rem 0;
+}
+
+.book-detail-stock {
+  font-size: 1.1rem;
+}
+
+.in-stock {
+  color: #2ed573;
+  font-weight: 600;
+}
+
+.out-of-stock {
+  color: #ff4757;
+  font-weight: 600;
+}
+
+.book-detail-description {
+  margin-top: 1rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #e0e0e0;
+}
+
+.book-detail-description h3 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.book-detail-description p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+.book-detail-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.add-to-cart-detail-btn {
+  flex: 1;
+  padding: 1rem 2rem;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.3s, transform 0.2s;
+}
+
+.add-to-cart-detail-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.add-to-cart-detail-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.buy-now-detail-btn {
+  flex: 1;
+  padding: 1rem 2rem;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.3s, transform 0.2s;
+}
+
+.buy-now-detail-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.buy-now-detail-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.buy-now-detail-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.not-found {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.not-found h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 968px) {
+  .book-detail-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .book-detail-info h1 {
+    font-size: 2rem;
+  }
+  
+  .book-detail-price {
+    font-size: 1.5rem;
+  }
+}
+
